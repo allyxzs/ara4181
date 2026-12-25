@@ -1,0 +1,10 @@
+name: ara4181
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Young Pets Organizer — Organizer for young pets with records, documents and shared responsibilities (ARA 4181, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4181:
+    main: src/main.cr
